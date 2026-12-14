@@ -1,8 +1,8 @@
 
   :root{
-    --ground:#FBFAF7; --surface:#FFFFFF; --tint:#EEF3EC; --tint-2:#F4F2EC;
-    --ink:#16211F; --ink-soft:#586562; --line:#E4E0D7;
-    --accent:#2F7552; --accent-fill:#2F7552; --accent-ink:#1E4430; --accent-deep:#163224;
+    --ground:#FFFFFF; --surface:#FFFFFF; --tint:#EAFAF8; --tint-2:#F5F6FA;
+    --ink:#0C0A3E; --ink-soft:#555778; --line:#E5E6F0;
+    --accent:#0C0A3E; --accent-fill:#0C0A3E; --accent-ink:#0C0A3E; --accent-deep:#080627;
     --bad:#B4443A;
     color-scheme:light;
     --serif:"Fraunces", ui-serif, Georgia, serif;
@@ -11,9 +11,9 @@
     --col: 760px;
   }
   :root[data-theme="dark"]{
-    --ground:#0E1413; --surface:#151E1C; --tint:#12312D; --tint-2:#1B2624;
-    --ink:#ECEFEC; --ink-soft:#9AA8A4; --line:#26302E;
-    --accent:#6FCB93; --accent-fill:#57B075; --accent-ink:#BEE6CB; --accent-deep:#0F2419;
+    --ground:#0A0930; --surface:#141250; --tint:#1B2066; --tint-2:#17154F;
+    --ink:#FFFFFF; --ink-soft:#B4B6D6; --line:#2C2A72;
+    --accent:#55DCD0; --accent-fill:#55DCD0; --accent-ink:#9BECE5; --accent-deep:#080627;
     --bad:#E0776C;
   }
 
@@ -33,7 +33,9 @@
   header.nav{position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--ground) 90%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
   .nav .wrap-wide{display:flex; align-items:center; gap:1.4rem; height:62px;}
   .brand{display:flex; align-items:center; gap:.5rem; font-family:var(--serif); font-weight:600; font-size:1.12rem;}
-  .brand .mark{width:25px; height:25px; border-radius:7px; background:var(--accent-fill); color:#fff; display:grid; place-items:center; font-size:.78rem; font-weight:700; font-family:var(--sans); flex:none;}
+  .brand .logo{height:24px; width:auto; color:var(--ink); flex:none;}
+  :root h1 .hl, :root h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.75) 62% 92%, transparent 92%);}
+  :root[data-theme="dark"] h1 .hl, :root[data-theme="dark"] h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.32) 62% 92%, transparent 92%);}
   .nav nav{margin-left:auto; display:flex; align-items:center; gap:1.3rem;}
   .nav nav a.lnk{font-size:.9rem; color:var(--ink-soft); text-decoration:none;}
   .nav nav a.lnk:hover{color:var(--ink);}

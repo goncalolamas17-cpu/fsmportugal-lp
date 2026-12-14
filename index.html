@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>FSM — Software de gestão e orçamentos para eletricistas, canalizadores e empreiteiros</title>
 <meta name="description" content="FSM é o programa de gestão de clientes, calendário e orçamentos para eletricistas, canalizadores, pintores, empreiteiros e mecânicos. Vê o lucro real de cada trabalho.">
-<meta name="theme-color" content="#2F7552">
+<meta name="theme-color" content="#0C0A3E">
 <meta name="google-site-verification" content="6vtppILxFw7-F6gWwFHlgMCSxCvAEJUDkCNxnvgwPuQ">
 <link rel="canonical" href="https://fsmportugal.pt/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -38,9 +38,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
   :root{
-    --ground:#FBFAF7; --surface:#FFFFFF; --tint:#EEF3EC; --tint-2:#F4F2EC;
-    --ink:#16211F; --ink-soft:#586562; --line:#E4E0D7;
-    --accent:#2F7552; --accent-fill:#2F7552; --accent-ink:#1E4430; --accent-deep:#163224;
+    --ground:#FFFFFF; --surface:#FFFFFF; --tint:#EAFAF8; --tint-2:#F5F6FA;
+    --ink:#0C0A3E; --ink-soft:#555778; --line:#E5E6F0;
+    --accent:#0C0A3E; --accent-fill:#0C0A3E; --accent-ink:#0C0A3E; --accent-deep:#080627;
     --bad:#B4443A;
     color-scheme:light;
     --serif:"Fraunces", ui-serif, Georgia, serif;
@@ -49,9 +49,9 @@
     --col: 760px;
   }
   :root[data-theme="dark"]{
-    --ground:#0E1413; --surface:#151E1C; --tint:#12312D; --tint-2:#1B2624;
-    --ink:#ECEFEC; --ink-soft:#9AA8A4; --line:#26302E;
-    --accent:#6FCB93; --accent-fill:#57B075; --accent-ink:#BEE6CB; --accent-deep:#0F2419;
+    --ground:#0A0930; --surface:#141250; --tint:#1B2066; --tint-2:#17154F;
+    --ink:#FFFFFF; --ink-soft:#B4B6D6; --line:#2C2A72;
+    --accent:#55DCD0; --accent-fill:#55DCD0; --accent-ink:#9BECE5; --accent-deep:#080627;
     --bad:#E0776C;
   }
 
@@ -71,7 +71,16 @@
   header.nav{position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--ground) 90%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
   .nav .wrap-wide{display:flex; align-items:center; gap:1.4rem; height:62px;}
   .brand{display:flex; align-items:center; gap:.5rem; font-family:var(--serif); font-weight:600; font-size:1.12rem;}
-  .brand .mark{width:25px; height:25px; border-radius:7px; background:var(--accent-fill); color:#fff; display:grid; place-items:center; font-size:.78rem; font-weight:700; font-family:var(--sans); flex:none;}
+  .brand .logo{height:24px; width:auto; color:var(--ink); flex:none;}
+  :root h1 .hl, :root h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.75) 62% 92%, transparent 92%);}
+  :root[data-theme="dark"] h1 .hl, :root[data-theme="dark"] h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.32) 62% 92%, transparent 92%);}
+  :root .hv-card{color:#0C0A3E;}
+  :root .hv-card .pill{background:#EAFAF8; color:#0C0A3E;}
+  :root .hv-photo{background:#0C0A3E;}
+  :root .tap-ripple{background:rgba(85,220,208,.4);}
+  :root .tap-hint .dot, :root .art-pill .dot, :root .quem .pill .dot{background:#55DCD0;}
+  :root .tm-who img{border-color:#55DCD0;}
+  :root .cookiebar .btn-primary{background:#55DCD0; color:#0C0A3E;}
   .nav nav{margin-left:auto; display:flex; align-items:center; gap:1.3rem;}
   .nav nav a.lnk{font-size:.9rem; color:var(--ink-soft); text-decoration:none;}
   .nav nav a.lnk:hover{color:var(--ink);}
@@ -613,7 +622,7 @@
 <div id="site">
 <header class="nav">
   <div class="wrap-wide">
-    <div class="brand"><span class="mark">F</span> FSM</div>
+    <div class="brand"><svg class="logo" viewBox="6 8 208 96" role="img" aria-label="FSM"><g fill="none" stroke="currentColor" stroke-width="14"><path d="M24 100V34C24 22 32 17 45 18M9 49H45"/><path d="M97 54C90 45 62 43 62 58C62 74 96 66 96 82C96 98 66 99 57 87"/><path d="M118 100V42M118 64C118 54 124 49 132 49C141 49 146 54 146 64V100M146 64C146 54 152 49 161 49C171 49 176 55 176 65V100"/></g><rect x="191" y="80" width="20" height="20" fill="#55DCD0"/></svg></div>
     <nav>
       <a class="lnk" href="#destaque">Funcionalidades</a>
       <a class="lnk" href="#preco">Preço</a>
@@ -925,7 +934,7 @@
 <footer>
   <div class="wrap-wide">
     <div class="fbrand">
-      <div class="brand"><span class="mark">F</span> FSM</div>
+      <div class="brand"><svg class="logo" viewBox="6 8 208 96" role="img" aria-label="FSM"><g fill="none" stroke="currentColor" stroke-width="14"><path d="M24 100V34C24 22 32 17 45 18M9 49H45"/><path d="M97 54C90 45 62 43 62 58C62 74 96 66 96 82C96 98 66 99 57 87"/><path d="M118 100V42M118 64C118 54 124 49 132 49C141 49 146 54 146 64V100M146 64C146 54 152 49 161 49C171 49 176 55 176 65V100"/></g><rect x="191" y="80" width="20" height="20" fill="#55DCD0"/></svg></div>
       <p>Gestão de clientes, obra e contas para quem faz trabalho de terreno em Portugal.</p>
     </div>
     <div>

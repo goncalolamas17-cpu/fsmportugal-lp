@@ -35,7 +35,7 @@
 <body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
   :root{
     --ground:#FFFFFF; --surface:#FFFFFF; --tint:#EAFAF8; --tint-2:#F5F6FA;
@@ -43,8 +43,8 @@
     --accent:#0C0A3E; --accent-fill:#0C0A3E; --accent-ink:#0C0A3E; --accent-deep:#080627;
     --bad:#B4443A;
     color-scheme:light;
-    --serif:"Fraunces", ui-serif, Georgia, serif;
-    --sans:"Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --serif:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --sans:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
     --pad: clamp(1.25rem, 5vw, 2.5rem);
     --col: 760px;
   }
@@ -58,7 +58,7 @@
   *{box-sizing:border-box;}
   html{-webkit-text-size-adjust:100%; scroll-behavior:smooth;}
   body{margin:0; background:var(--ground); color:var(--ink); font-family:var(--sans); font-size:1rem; line-height:1.6; -webkit-font-smoothing:antialiased; font-synthesis:none;}
-  h1,h2,h3{font-family:var(--serif); font-weight:500; line-height:1.12; text-wrap:balance; margin:0; letter-spacing:-.012em;}
+  h1,h2,h3{font-family:var(--serif); font-weight:800; line-height:1.12; text-wrap:balance; margin:0; letter-spacing:-.028em;}
   p{margin:0;}
   a{color:inherit;}
   svg{display:block;}
@@ -74,9 +74,6 @@
   .brand .logo{height:24px; width:auto; color:var(--ink); flex:none;}
   :root h1 .hl, :root h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.75) 62% 92%, transparent 92%);}
   :root[data-theme="dark"] h1 .hl, :root[data-theme="dark"] h2 .hl{background:linear-gradient(transparent 62%, rgba(85,220,208,.32) 62% 92%, transparent 92%);}
-  :root .hv-card{color:#0C0A3E;}
-  :root .hv-card .pill{background:#EAFAF8; color:#0C0A3E;}
-  :root .hv-photo{background:#0C0A3E;}
   :root .tap-ripple{background:rgba(85,220,208,.4);}
   :root .tap-hint .dot, :root .art-pill .dot, :root .quem .pill .dot{background:#55DCD0;}
   :root .tm-who img{border-color:#55DCD0;}
@@ -109,19 +106,19 @@
   .hero .actions{display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.6rem;}
   .hero .fine{margin-top:.9rem; font-size:.82rem; color:var(--ink-soft);}
 
-  /* colagem de fotos do hero */
   .hero-visual{display:grid; grid-template-columns:1fr 1fr; gap:.75rem; width:100%; max-width:460px; margin-inline:auto;}
   @media (min-width:960px){ .hero-visual{margin-inline:0 0 0 auto; max-width:min(460px,max(280px,calc((100svh - 15.5rem)/1.125)));} }
-  .hv-photo{position:relative; border-radius:16px; overflow:hidden; box-shadow:0 16px 34px -18px rgba(11,59,55,.28); background:#04211E;}
+  .hv-photo{position:relative; border-radius:16px; overflow:hidden; box-shadow:0 16px 34px -18px rgba(12,10,62,.3); background:#0C0A3E;}
   .hv-photo img{width:100%; height:100%; object-fit:cover; display:block;}
+  .hv-nota{margin-top:.6rem; text-align:center; font-size:.7rem; color:var(--ink-soft);}
   .hv-main{grid-column:1/3; aspect-ratio:16/10;}
-  .hv-tag{position:absolute; left:.7rem; bottom:.7rem; background:rgba(4,33,30,.78); color:#fff; font-size:.7rem; font-weight:700; letter-spacing:.02em; padding:.32rem .6rem; border-radius:999px; backdrop-filter:blur(3px);}
+  .hv-tag{position:absolute; left:.7rem; bottom:.7rem; background:rgba(12,10,62,.8); color:#fff; font-size:.7rem; font-weight:700; letter-spacing:.02em; padding:.32rem .6rem; border-radius:999px; backdrop-filter:blur(3px);}
   .hv-a, .hv-b{aspect-ratio:1/1;}
-  .hv-card{grid-column:1/3; background:#fff; color:#16211F; border-radius:14px; padding:.9rem 1.05rem; box-shadow:0 16px 34px -18px rgba(0,0,0,.45); display:flex; align-items:center; justify-content:space-between; gap:.75rem;}
+  .hv-card{grid-column:1/3; background:#fff; color:#0C0A3E; border-radius:14px; padding:.9rem 1.05rem; box-shadow:0 16px 34px -18px rgba(0,0,0,.45); display:flex; align-items:center; justify-content:space-between; gap:.75rem;}
   .hv-card .hv-info{display:flex; flex-direction:column; gap:.15rem;}
-  .hv-card .hv-lbl{font-size:.72rem; color:#586562;}
+  .hv-card .hv-lbl{font-size:.72rem; color:#555778;}
   .hv-card .hv-val{font-size:.95rem; font-weight:700;}
-  .hv-card .pill{font-size:.68rem; font-weight:700; padding:.28rem .6rem; border-radius:999px; background:#EEF3EC; color:#1E4430; white-space:nowrap;}
+  .hv-card .pill{font-size:.68rem; font-weight:700; padding:.28rem .6rem; border-radius:999px; background:#EAFAF8; color:#0C0A3E; white-space:nowrap;}
 
   /* screenshot — cantos arredondados, sombra suave */
   .shot{
@@ -162,7 +159,7 @@
   .phone-navbar{container-type:inline-size; background:#fff; border-top:1px solid #e5e7eb; display:grid; grid-template-columns:repeat(6,1fr); align-items:center;}
   .phone-navbar .nv{text-transform:none; display:flex; flex-direction:column; align-items:center; gap:2.4cqw; color:#6b7280; font-size:2.8cqw; font-weight:600; line-height:1; white-space:nowrap; letter-spacing:-.01em; font-family:var(--sans); pointer-events:none;}
   .phone-navbar .nv svg{width:6.4cqw; height:6.4cqw; stroke:currentColor; fill:none; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round;}
-  .phone-navbar .nv.on{color:#2bb3a3;}
+  .phone-navbar .nv.on{color:#0C0A3E; font-weight:800; box-shadow:inset 0 .9cqw 0 #55DCD0;}
 
   .phone-navbar .nav-hotspot{height:100%;}
   /* ver o ecrã completo */
@@ -254,12 +251,6 @@
   .tabs button .ti{display:inline-flex; flex:none;}
   .tabs button .tl{flex:1 1 auto; text-align:left;}
   .tabs button .ti svg{display:block;}
-  @media (max-width:640px){
-    .destaque-grid{grid-template-columns:124px minmax(0,1fr)!important; column-gap:.6rem!important;}
-    .tabs button{gap:.35rem; padding:.55rem .5rem!important; font-size:.78rem!important;}
-    .tabs button::after{width:6px; height:6px; margin-left:-.1rem;}
-    .tabs button .ti svg{width:15px; height:15px;}
-  }
   .dpane h3{font-size:1.35rem; line-height:1.2; margin-bottom:.6rem;}
   .dpane p{color:var(--ink-soft); max-width:56ch; margin-bottom:1.4rem;}
   @media (max-width:859px){
@@ -542,9 +533,6 @@
     .como, .destaque, .transf, .video-sec, .pricing, .quem, .faq{padding-top:2.25rem; padding-bottom:2.25rem;}
     .hero{padding-top:2rem; padding-bottom:1.75rem;}
     .hero-inner{gap:1.6rem;}
-    .hero-visual{gap:.5rem;}
-    .hv-main{aspect-ratio:16/9;}
-    .hv-a, .hv-b{aspect-ratio:4/3;}
     .como ol{margin-top:1.4rem;}
     .como-photo{aspect-ratio:16/10;}
     .tcard-photo{aspect-ratio:2/1;}
@@ -577,45 +565,33 @@
   }
   .so-mob{display:none;}
   @media (max-width:600px){ .so-desk{display:none;} .so-mob{display:inline;} }
-  /* telemóvel: quem somos com a foto à direita */
-  @media (max-width:600px){
-    .quem-grid{grid-template-columns:minmax(0,1fr) 116px; column-gap:1rem; row-gap:0; align-items:start;}
-    .quem-text{display:contents;}
-    .quem .pill{grid-column:1; grid-row:1; justify-self:start;}
-    .quem h2{grid-column:1; grid-row:2; margin:.7rem 0 .6rem;}
-    .quem p.bio{grid-column:1/-1; font-size:.95rem; margin-bottom:.7rem;}
-    .quem p.bio:nth-of-type(1){grid-column:1; grid-row:3;}
-    .quem p.bio:nth-of-type(2){grid-row:4;}
-    .quem p.bio:nth-of-type(3){grid-row:5;}
-    .quem .btn{grid-column:1/-1; grid-row:6; justify-self:start; margin-top:.5rem;}
-    .quem-photo{grid-column:2; grid-row:1/4; width:116px; aspect-ratio:3/4; border-radius:14px; margin:0; align-self:start;}
-    .quem-photo img{object-position:center 18%;}
-    .quem-photo .tag{left:.4rem; right:.4rem; bottom:.4rem; padding:.3rem .4rem; font-size:.68rem; text-align:center; border-radius:6px;}
-  }
-  /* telemóvel: antes e depois lado a lado, linhas alinhadas */
-  @media (max-width:739px){
-    .cols{grid-template-columns:1fr 1fr; grid-template-rows:auto auto repeat(4,auto); gap:0 .6rem;}
-    .tcard{display:grid; grid-template-rows:subgrid; grid-row:span 6; padding:0 .75rem .3rem; row-gap:0;}
-    .tcard-photo{aspect-ratio:5/3; margin:0 -.75rem .8rem;}
-    .tcard h3{font-size:.95rem; margin-bottom:.7rem;}
-    .tcard ul{display:contents;}
-    .tcard li{font-size:.85rem; line-height:1.35; gap:.4rem; padding-bottom:.75rem; align-self:start;}
-  }
-  /* telemóvel: botões à esquerda, telemóvel à direita, texto por cima */
+  /* telemóvel: uma coluna, alvos de toque grandes */
   @media (max-width:640px){
-    .destaque-grid{grid-template-columns:104px minmax(0,1fr); column-gap:.7rem; row-gap:0; align-items:start;}
-    .destaque-left, .dgrid, .destaque-right{display:contents;}
-    .destaque-left .eyebrow{grid-column:1/-1; grid-row:1; text-align:center;}
-    .destaque h2.head{grid-column:1/-1; grid-row:2; margin:.5rem auto 1.2rem;}
-    .dpane{grid-column:1/-1; grid-row:3; margin-bottom:1.1rem;}
-    .dpane h3{min-height:2.4em; margin-bottom:.4rem;}
-    .dpane p{margin-bottom:0; min-height:4.8em;}
-    .tabs{grid-column:1; grid-row:4; flex-direction:column; flex-wrap:nowrap; justify-content:flex-start; overflow:visible; gap:.4rem; margin:0; padding:0;}
-    .tabs button{white-space:normal; text-align:left; width:100%; font-size:.8rem; line-height:1.2; padding:.6rem .65rem; scroll-snap-align:none;}
-    .destaque-right .shot{grid-column:2; grid-row:4; min-width:0;}
-    .shot.is-mobile{padding:0;}
-    .tap-hint{grid-column:1/-1; grid-row:5;}
-    .ver-ecra{grid-column:1/-1; grid-row:6; justify-self:center;}
+    body .hero .actions .btn{width:100%; justify-content:center; text-align:center; padding-block:1rem;}
+    body .hv-main{aspect-ratio:16/9;}
+    body .hv-a, body .hv-b{aspect-ratio:4/3;}
+    body .wa-float{width:44px; height:44px;}
+
+    body .destaque-grid{display:flex; flex-direction:column; gap:0;}
+    body .destaque-left, body .dgrid{display:contents;}
+    body .destaque-left .eyebrow{order:1; text-align:center;}
+    body .destaque h2.head{order:2; text-align:center; margin:.5rem 0 1.2rem;}
+    body .dpane{order:3; text-align:center; margin-bottom:1rem;}
+    body .dpane h3{min-height:2.4em; margin-bottom:.4rem;}
+    body .dpane p{margin:0; min-height:6.4em; font-size:.93rem;}
+    body .destaque .tabs{order:4; display:flex; flex-direction:row; flex-wrap:nowrap; justify-content:flex-start; gap:.5rem; overflow-x:auto; scroll-snap-type:x proximity; margin:0 calc(var(--pad) * -1) .9rem; padding:.25rem var(--pad) .6rem;}
+    body .destaque .tabs button{width:auto; flex:none; min-height:44px; padding:.55rem .95rem; font-size:.86rem; white-space:nowrap; scroll-snap-align:start;}
+    body .destaque .tabs button::after{display:none;}
+    body .destaque .phone-frame{width:min(290px,82%);}
+    body .destaque-right{order:5;}
+
+    body .cols{grid-template-columns:1fr; gap:1rem;}
+    body .tcard li{font-size:.95rem;}
+
+    body .quem-photo{order:-1;}
+    body .quem p.bio{font-size:.98rem;}
+
+    body .price-card li{font-size:.92rem;}
   }
 </style>
 
@@ -731,8 +707,7 @@
           <span class="dot" aria-hidden="true"></span>
           Experimenta — toca na app para navegar
         </p>
-        <button type="button" class="ver-ecra" data-ver-ecra hidden>Ver o ecrã completo</button>
-      </div>
+        <button type="button" class="ver-ecra" data-ver-ecra hidden>Ver o ecrã completo</button>      </div>
     </div>
   </div>
 </section>
@@ -1133,25 +1108,25 @@
   var FEATURES = [
     {tab:"Painel", title:"Vê o lucro real, não só o que faturas.",
       body:"Faturação, custos e margem sempre atualizados. Ao fim do mês sabes quanto entrou, quanto gastaste e quanto sobrou — sem tocar numa folha de Excel.",
-      shot:"Painel do FSM", img:"/img/3c9a778140c5.jpg", imgMobile:"/img/f5a1c65ee902.jpg", imgMobileNav:"/img/3192f4f54ed9.jpg" },
+      shot:"Painel do FSM", img:"/img/3c9a778140c5.jpg", imgMobile:"/img/app-painel.png", imgMobileNav:"/img/app-nav-painel.png" },
     { tab:"Nada esquecido", title:"A app avisa-te antes de perderes o cliente.",
       body:"Quando um orçamento está há dias sem resposta, aparece um aviso no teu ecrã. Não voltas a perder trabalho por esquecimento. Responder na primeira hora multiplica por 7 as hipóteses de fechar o negócio (estudo da Harvard Business Review, 2011).",
-      shot:"Aviso do FSM", img:"/img/124c5a61c34b.jpg", imgMobile:"/img/6189c8cb3d2f.jpg", imgMobileNav:"/img/3192f4f54ed9.jpg" },
+      shot:"Aviso do FSM", img:"/img/124c5a61c34b.jpg", imgMobile:"/img/app-avisos.png", imgMobileNav:"/img/app-nav-painel.png" },
     { tab:"Clientes", title:"Sabe em que pé está cada trabalho.",
       body:"Do primeiro telefonema ao trabalho fechado. Cada cliente com o seu estado, notas, orçamentos e histórico — tudo num sítio.",
-      shot:"Pipeline do FSM", img:"/img/7af4d7afa56d.jpg", imgMobile:"/img/2c90cf931e3f.jpg", imgMobileNav:"/img/be085c439377.jpg" },
+      shot:"Pipeline do FSM", img:"/img/7af4d7afa56d.jpg", imgMobile:"/img/app-clientes.png", imgMobileNav:"/img/app-nav-pipeline.png" },
     { tab:"Tarefas", title:"Cada trabalho, com a sua lista de tarefas.",
       body:"Organiza o que falta fazer por prazo e por estado — a fazer, em curso, concluído. Sem post-its, sem esquecer o que falta comprar ou tratar.",
-      shot:"Tarefas do FSM", img:"/img/cf9ce843ab6c.jpg", imgMobile:"/img/f10967ea09bb.jpg", imgMobileNav:"/img/8ecd66586705.jpg" },
+      shot:"Tarefas do FSM", img:"/img/cf9ce843ab6c.jpg", imgMobile:"/img/app-tarefas.png", imgMobileNav:"/img/app-nav-tarefas.png" },
     { tab:"Agenda", title:"A tua semana, ligada aos clientes e à equipa.",
       body:"Trabalhos e marcações no mesmo calendário. O cliente escolhe a hora dentro do teu horário, sem trocar dez mensagens contigo.",
-      shot:"Calendário do FSM", img:"/img/3093a2a9ceaf.jpg", imgMobile:"/img/agenda-m3.jpg", imgMobileNav:"/img/9762fd70f835.jpg" },
+      shot:"Calendário do FSM", img:"/img/3093a2a9ceaf.jpg", imgMobile:"/img/app-agenda.png", imgMobileNav:"/img/app-nav-agenda.png" },
     { tab:"Orçamentos", title:"Orçamentos com a tua marca, prontos a enviar.",
       body:"Escolhes materiais e horas, o preço sai das tuas contas e da tua margem. Sai um PDF com o teu logótipo, daqueles que ajudam a fechar o trabalho.",
-      shot:"Orçamento do FSM", img:"/img/c9fb9702e9eb.jpg", imgMobile:"/img/6ea18d5a0104.jpg", imgMobileNav:"/img/3f58215e699c.jpg" },
+      shot:"Orçamento do FSM", img:"/img/c9fb9702e9eb.jpg", imgMobile:"/img/app-orcamentos.png", imgMobileNav:"/img/app-nav-orc.png" },
     { tab:"Preço certo", title:"Uma calculadora que te diz quanto cobrar.",
       body:"Metes os custos fixos, os materiais e os dias de trabalho. A app calcula o preço que cobre tudo e ainda te deixa margem.",
-      shot:"Calculadora do FSM", img:"/img/1c672a2b1109.jpg", imgMobile:"/img/6a82b9a75d61.jpg", imgMobileNav:"/img/3f58215e699c.jpg" }
+      shot:"Calculadora do FSM", img:"/img/1c672a2b1109.jpg", imgMobile:"/img/app-preco.png", imgMobileNav:"/img/app-nav-orc.png" }
 
   ];
   var TAB_ICONS = {
@@ -1319,7 +1294,7 @@
     return null;
   }
   function desenharBarra(bar, src){
- var ATIVO = {"/img/3192f4f54ed9.jpg":0,"/img/be085c439377.jpg":1,"/img/8ecd66586705.jpg":2,"/img/9762fd70f835.jpg":3,"/img/3f58215e699c.jpg":4};
+ var ATIVO = {"/img/app-nav-painel.png":0,"/img/app-nav-pipeline.png":1,"/img/app-nav-tarefas.png":2,"/img/app-nav-agenda.png":3,"/img/app-nav-orc.png":4};
  var ativo = (src in ATIVO) ? ATIVO[src] : -1;
  var ITENS = [
   ["Painel",'<rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>'],

@@ -5,8 +5,8 @@
     --accent:#0C0A3E; --accent-fill:#0C0A3E; --accent-ink:#0C0A3E; --accent-deep:#080627;
     --bad:#B4443A;
     color-scheme:light;
-    --serif:"Fraunces", ui-serif, Georgia, serif;
-    --sans:"Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --serif:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --sans:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
     --pad: clamp(1.25rem, 5vw, 2.5rem);
     --col: 760px;
   }

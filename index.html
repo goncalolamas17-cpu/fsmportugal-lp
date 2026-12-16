@@ -10,9 +10,9 @@
 <link rel="canonical" href="https://fsmportugal.pt/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:image" content="https://fsmportugal.pt/og.jpg">
-<meta property="og:image:width" content="700">
-<meta property="og:image:height" content="394">
-<meta property="og:image:alt" content="Profissional a trabalhar num quadro elétrico — FSM">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FSM: sabe o que vai sobrar. Para quem faz obras e biscates.">
 <meta name="twitter:image" content="https://fsmportugal.pt/og.jpg">
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -25,7 +25,154 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FSM — Software de gestão e orçamentos para eletricistas, canalizadores e empreiteiros">
 <meta name="twitter:description" content="FSM é o programa de gestão de clientes, calendário e orçamentos para eletricistas, canalizadores, pintores, empreiteiros e mecânicos. Vê o lucro real de cada trabalho.">
-<style>[hidden]{display:none!important}</style>
+<style>[hidden]{display:none!important}
+  /* identidade das redes: fita métrica, pontos, papel */
+  body .hero{background:radial-gradient(900px 600px at 78% 45%,rgba(85,220,208,.22),transparent 65%),linear-gradient(160deg,#0C0A3E 0%,#141157 100%) !important;color:#fff;}
+  body .hero h1,body .hero .para-quem{color:#fff;}
+  body .hero h1 .hl{background:none;color:#55DCD0;}
+  body .hero p.lede{color:rgba(255,255,255,.85) !important;}
+  body .hero .btn-primary{background:#55DCD0;border-color:#55DCD0;color:#0C0A3E;}
+  body section.testemunho{background:#fff !important;}
+  .fita{height:44px;background-color:#55DCD0;background-image:repeating-linear-gradient(90deg,#0C0A3E 0 2px,transparent 2px 60px),repeating-linear-gradient(90deg,#0C0A3E 0 1px,transparent 1px 12px);background-size:100% 20px,100% 11px;background-repeat:no-repeat;box-shadow:0 8px 18px rgba(12,10,62,.14);position:relative;z-index:2;}
+  .para-quem{font-weight:800;font-size:1.3rem;color:#0C0A3E;margin:.2rem 0 .6rem;}
+  .hv-mesa{grid-column:1/-1;display:flex;align-items:flex-start;justify-content:center;gap:18px;padding:6px 0 2px;}
+  .hv-post{background:#FFF1A8;color:#0C0A3E;font:700 1.9rem/1.05 'Caveat',cursive;padding:22px 24px 20px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(12,10,62,.18);position:relative;}
+  .hv-post:before{content:"";position:absolute;top:-10px;left:50%;width:68px;height:22px;margin-left:-34px;background:rgba(255,255,255,.65);transform:rotate(-4deg);}
+  .hv-aviso{background:#fff;color:#0C0A3E;border-radius:18px;padding:16px 22px;transform:rotate(3deg);box-shadow:0 18px 34px rgba(12,10,62,.18);}
+  .hv-aviso small{display:block;font-weight:700;color:#6B6F8A;font-size:.8rem;}
+  .hv-aviso b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.02em;}
+  .hv-aviso span{font-size:.8rem;color:#6B6F8A;}
+  .reel-sec{padding:64px 0;text-align:center;background:#0C0A3E;color:#fff;}
+  .reel-sec h2,.reel-sec .eyebrow{color:#fff;}
+  .reel-sec .hl{color:#55DCD0;background:none;}
+  .reel{display:block;width:min(320px,82vw);height:auto;margin:22px auto 0;border-radius:28px;box-shadow:0 30px 60px rgba(0,0,0,.45);}
+  details.mais>summary{cursor:pointer;font-weight:800;padding:18px 0;list-style:none;text-decoration:underline;text-underline-offset:4px;}
+  details.mais>summary::-webkit-details-marker{display:none;}
+  details.mais[open]>summary{display:none;}
+  @media (min-width:900px){ .hero-inner{align-items:center !important;} .hero h1{font-size:3.6rem;} }
+
+  .passos{padding:clamp(3rem,7vw,5rem) 0;text-align:center;overflow:hidden;background:#fff;}
+  .passos h2{font-size:clamp(1.7rem,3.8vw,2.6rem);margin:.6rem auto 0;max-width:22ch;}
+  .passos ol{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:2.6rem;text-align:left;}
+  .passos li{position:relative;min-width:0;}
+  .ps-fita,.ps-num{display:none;}
+  .ps-num{width:44px;height:44px;border-radius:50%;background:#0C0A3E;color:#fff;font-weight:800;align-items:center;justify-content:center;margin:-22px 0 0 18px;position:relative;z-index:3;}
+  .passos li h3{font-size:1.35rem;font-weight:800;margin:1rem 0 .4rem;}
+  .passos li>p{color:#4A4D6B;line-height:1.55;margin:0;}
+  .ps-cena{position:relative;height:350px;border-radius:28px;background:#F3F5F9;overflow:hidden;}
+  .ps-cena>*{position:absolute;}
+  .ps-card{background:#fff;border-radius:18px;box-shadow:0 22px 40px rgba(12,10,62,.16),0 3px 8px rgba(12,10,62,.08);color:#0C0A3E;}
+  .ps-check{left:9%;top:42px;width:68%;padding:14px 20px;transform:rotate(-3deg);}
+  .ps-check p{display:flex;gap:10px;align-items:center;font-weight:800;margin:0;padding:11px 0;border-bottom:2px solid #ECEEF4;}
+  .ps-check p:last-child{border:0;}
+  .ps-check svg{color:#0C8C82;background:#E4F9F7;border-radius:6px;padding:2px;width:22px;height:22px;}
+  .ps-call{right:6%;top:208px;display:flex;gap:12px;align-items:center;background:#0C0A3E;color:#fff;border-radius:99px;padding:10px 24px 10px 10px;box-shadow:0 20px 36px rgba(12,10,62,.3);transform:rotate(2deg);animation:ps-flutua 5s ease-in-out infinite;}
+  .ps-call img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid #55DCD0;}
+  .ps-call small{display:block;font-size:.75rem;opacity:.8;}
+  .ps-call b{font-size:1.45rem;font-weight:800;}
+  .ps-tile{width:62px;height:62px;border-radius:18px;background:#fff;color:#0C0A3E;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 30px rgba(12,10,62,.2);animation:ps-flutua 4.2s ease-in-out infinite;}
+  .ps-tile i{position:absolute;right:-7px;top:-8px;width:26px;height:26px;border-radius:50%;background:#FF6B57;color:#fff;font:800 .75rem/22px var(--sans);text-align:center;border:2px solid #fff;font-style:normal;}
+  .ps-t1{right:8%;top:22px;rotate:9deg;}
+  .ps-mao{font:700 1.7rem/1 'Caveat',cursive;color:#0C0A3E;transform:rotate(-5deg);}
+  .ps-m1{left:10%;bottom:26px;}
+  .ps-post{background:#FFF1A8;color:#0C0A3E;font:700 1.55rem/1.05 'Caveat',cursive;padding:24px 20px 18px;box-shadow:0 16px 28px rgba(12,10,62,.18);}
+  .ps-post:before{content:"";position:absolute;top:-10px;left:50%;width:62px;height:21px;margin-left:-31px;background:rgba(255,255,255,.7);transform:rotate(-4deg);}
+  .ps-p2{left:7%;top:24px;transform:rotate(-7deg);}
+  .ps-seta{width:92px;left:45%;top:26px;}
+  .ps-orc{right:6%;bottom:14px;width:70%;padding:8px 18px;transform:rotate(2deg);}
+  .ps-l{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.9rem;font-weight:600;}
+  .ps-l em{font-style:normal;font-size:.7rem;font-weight:800;background:#55DCD0;border-radius:99px;padding:3px 10px;}
+  .ps-tot{border-top:2px dashed #C9CCDA;margin-top:6px;padding-top:10px;font-size:1.15rem;font-weight:800;}
+  .ps-t2{right:6%;top:44px;rotate:-10deg;}
+  .ps-talao{left:10%;top:20px;width:70%;background:#fff;color:#0C0A3E;padding:18px 20px 22px;font-family:ui-monospace,'Space Mono',Menlo,monospace;box-shadow:0 22px 40px rgba(12,10,62,.16);transform:rotate(-2deg);}
+  .ps-talao:after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:13px;background:linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/22px 22px,linear-gradient(225deg,#fff 50%,transparent 50%) 0 0/22px 22px;}
+  .ps-talao h4{margin:0 0 8px;font-size:.8rem;letter-spacing:.18em;text-align:center;padding-bottom:10px;border-bottom:2px dashed #C9CCDA;}
+  .ps-sobra{position:relative;display:flex;justify-content:space-between;align-items:center;border-top:2px dashed #C9CCDA;margin-top:10px;padding-top:26px;padding-bottom:10px;font-weight:800;}
+  .ps-sobra b{font:800 1.9rem var(--sans);margin-right:16px;}
+  .ps-sobra svg{position:absolute;right:-6px;top:16px;width:136px;}
+  .ps-t3{right:5%;top:44px;rotate:10deg;}
+  .ps-p3{right:4%;bottom:6px;transform:rotate(6deg);padding:20px 18px 14px;}
+  .ps-nota{font-size:.8rem;color:#8A8DA6;margin:1.6rem 0 0;}
+  @keyframes ps-flutua{0%,100%{translate:0 0}50%{translate:0 -9px}}
+  @media (prefers-reduced-motion:reduce){.ps-call,.ps-tile{animation:none}}
+  @media (min-width:900px){
+    .passos .wrap-wide{max-width:1100px;}
+    .passos ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin-top:0;}
+    .ps-num{display:none;}
+    .ps-fita{display:grid;grid-template-columns:repeat(3,1fr);height:40px;margin:2.4rem 0 1.6rem;width:100vw;position:relative;left:50%;transform:translateX(-50%) rotate(-.6deg);padding:0 calc((100vw - 1100px)/2);
+      background-color:#55DCD0;background-image:repeating-linear-gradient(90deg,#0C0A3E 0 2px,transparent 2px 60px),repeating-linear-gradient(90deg,#0C0A3E 0 1px,transparent 1px 12px);background-size:100% 14px,100% 8px;background-repeat:no-repeat;box-shadow:0 8px 16px rgba(12,10,62,.14);}
+    .ps-fita span{justify-self:center;align-self:center;width:52px;height:52px;border-radius:50%;background:#0C0A3E;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;border:4px solid #fff;}
+  }
+  @media (max-width:899px){.ps-num{display:flex;}}
+
+  .hero-visual.hx{display:block !important;position:relative;height:560px;min-width:0;}
+  .hx>*{position:absolute;}
+  .hx-fundo{display:none;}
+  .hx-tel{left:50%;top:14px;width:270px;translate:-50% 0;background:#0b0b0c;border-radius:42px;padding:9px;box-shadow:0 40px 70px rgba(12,10,62,.32);rotate:-2deg;}
+  .hx-tel img{display:block;width:100%;height:auto;border-radius:34px;aspect-ratio:390/760;object-fit:cover;object-position:top;}
+  .hx-post{left:calc(50% - 195px);top:425px;background:#FFF1A8;color:#0C0A3E;font:700 1.75rem/1.05 'Caveat',cursive;padding:22px 20px 18px;rotate:-8deg;box-shadow:0 16px 28px rgba(12,10,62,.2);}
+  .hx-card{left:calc(50% + 42px);top:380px;background:#fff;color:#0C0A3E;border-radius:18px;padding:14px 20px;rotate:4deg;box-shadow:0 22px 40px rgba(12,10,62,.26);white-space:nowrap;animation:ps-flutua 5s ease-in-out infinite;}
+  .hx-card small{display:block;font-weight:700;color:#6B6F8A;font-size:.78rem;}
+  .hx-card b{display:block;font-size:2.4rem;font-weight:800;line-height:1.1;}
+  .hx-card span{font-size:.72rem;color:#8A8DA6;}
+  @media (max-width:420px){.hx-post{left:4px;}.hx-card{left:auto;right:4px;}}
+  .lf-eu{display:flex;gap:14px;align-items:center;text-align:left;margin-bottom:1.3rem;padding-bottom:1.1rem;border-bottom:2px solid #ECEEF4;color:#0C0A3E;}
+  .lf-eu img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid #55DCD0;}
+  .lf-eu b{display:block;font-size:1.2rem;font-weight:800;}
+  .lf-eu span{font-size:.92rem;color:#4A4D6B;}
+  .lf-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:.3rem;}
+  .lf-chips button{font:700 .95rem var(--sans);color:#0C0A3E;background:#fff;border:1.5px solid #C9CCDA;border-radius:99px;padding:10px 16px;cursor:pointer;}
+  .lf-chips button[aria-pressed="true"]{background:#0C0A3E;border-color:#0C0A3E;color:#fff;}
+  .lf-escondido{position:absolute !important;width:1px !important;height:1px !important;opacity:0;pointer-events:none;}
+  .fixo{display:none;}
+  @media (max-width:899px){
+    .fixo{display:flex;justify-content:center;position:fixed;left:14px;right:88px;bottom:14px;z-index:40;box-shadow:0 14px 30px rgba(12,10,62,.3);translate:0 140%;transition:translate .25s;}
+    .fixo.on{translate:0 0;}
+  }
+
+  /* ronda de detalhe */
+  .nav nav a.lnk{color:#0C0A3E !important;}
+  .eyebrow{font-size:.82rem !important;}
+  .iva-nota,.ps-nota,.lead-form .fine{font-size:.85rem !important;}
+  body .final{background:#0C0A3E !important;}
+  .final::before,.final::after{display:none !important;}
+  body section.testemunho{background:#F5F6F9 !important;padding:clamp(3rem,7vw,5rem) 0;text-align:left;}
+  .tm2{display:grid;gap:2rem;max-width:960px !important;align-items:center;}
+  .tm2-foto{margin:0 auto;position:relative;width:min(320px,100%);}
+  .tm2-foto img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px rgba(12,10,62,.22);}
+  .tm2-foto figcaption{position:absolute;left:14px;bottom:14px;background:#fff;color:#0C0A3E;border-radius:16px;padding:10px 16px;box-shadow:0 14px 28px rgba(12,10,62,.22);}
+  .tm2-foto figcaption b{display:block;font-size:1.05rem;font-weight:800;}
+  .tm2-foto figcaption span{display:block;font-size:.85rem;color:#4A4D6B;}
+  .tm2-texto h2{margin:.5rem 0 .7rem;font-size:clamp(1.7rem,3.6vw,2.4rem);}
+  .tm2-texto p{color:#4A4D6B;font-size:1.08rem;line-height:1.6;margin:0 0 1.4rem;max-width:46ch;}
+  .tm2-num{display:flex;flex-wrap:wrap;gap:2.4rem;}
+  .tm2-num strong{display:block;font-size:3rem;font-weight:800;letter-spacing:-.03em;line-height:1.1;color:#0C0A3E;}
+  .tm2-num span{display:block;font-size:.92rem;color:#4A4D6B;max-width:18ch;}
+  @media (min-width:800px){.tm2{grid-template-columns:320px 1fr;gap:3.5rem;}}
+  .ps-fita{height:30px !important;}
+  body .destaque{background:#F5F6F9 !important;}
+  .tabs button,.tabs button:hover,.tabs button:active,.tabs button[aria-selected="true"]{box-shadow:none !important;transform:none !important;}
+  .tabs button:active{opacity:.85;}
+  @media (min-width:900px){.destaque-grid{align-items:center !important;}}
+  .garantia{display:flex;gap:14px;text-align:left;margin-top:1.4rem;padding-top:1.3rem;border-top:2px solid #ECEEF4;color:#0C0A3E;}
+  .garantia svg{flex:none;color:#0C8C82;}
+  .garantia b{display:block;font-size:1rem;font-weight:800;line-height:1.35;}
+  .garantia p{margin:.35rem 0 0;font-size:.88rem;color:#4A4D6B;line-height:1.5;}
+  .fin-esq .lf-eu{color:#fff;border-bottom:0;margin:1.6rem 0 0;padding:0;justify-content:center;}
+  .fin-esq .lf-eu span{color:rgba(255,255,255,.75);}
+  @media (min-width:900px){
+    .fin2{display:grid;grid-template-columns:1fr minmax(360px,440px);gap:4rem;align-items:center;max-width:1040px !important;text-align:left;}
+    .fin-esq{text-align:left;} .fin-esq h2,.fin-esq>p{text-align:left;margin-left:0;margin-right:0;}
+    .fin-esq h2{font-size:3rem;} .fin-esq .lf-eu{justify-content:flex-start;margin-top:2.2rem;}
+    .fin-dir .lead-form{margin:0;}
+  }
+  .tm2-texto,.tm2-texto h2,.tm2-texto p,.tm2-texto .eyebrow,.tm2-num{text-align:left !important;margin-left:0 !important;}
+  .price-grid{align-items:start !important;}
+  @media (max-width:799px){.tm2-texto,.tm2-texto h2,.tm2-texto p,.tm2-texto .eyebrow{text-align:center !important;margin-left:auto !important;margin-right:auto !important;}.tm2-num{justify-content:center;text-align:center !important;}.tm2-num div{text-align:center;}.tm2-num span{margin:0 auto;}}
+  @media (max-width:799px){.tm2-num{flex-wrap:nowrap !important;gap:1.4rem !important;}.tm2-num strong{font-size:2.5rem;}.fin-esq .lf-eu{margin-bottom:1.6rem !important;}}
+  .nav nav a.lnk{white-space:nowrap;}
+  @media (max-width:880px){.nav nav a.lnk{display:none;}}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FSM", "url": "https://fsmportugal.pt/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": "pt-PT", "description": "FSM é o programa de gestão de clientes, calendário e orçamentos para eletricistas, canalizadores, pintores, empreiteiros e mecânicos. Vê o lucro real de cada trabalho.", "audience": {"@type": "Audience", "audienceType": "Eletricistas, canalizadores, pintores, empreiteiros e outros profissionais de obras e serviços"}, "offers": {"@type": "Offer", "price": "15", "priceCurrency": "EUR", "description": "15 € + IVA por utilizador por mês. Configuração inicial: 75 € + IVA.", "url": "https://fsmportugal.pt/#preco"}, "areaServed": {"@type": "Country", "name": "Portugal"}, "availableLanguage": "pt-PT"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Que programa posso usar para fazer orçamentos de obras?", "acceptedAnswer": {"@type": "Answer", "text": "O FSM cria o orçamento a partir dos custos reais do trabalho: materiais, horas e outras despesas. Sai em PDF com o teu logótipo e contactos, e podes enviá-lo ao cliente por link."}}, {"@type": "Question", "name": "Como calculo o preço à hora do meu trabalho?", "acceptedAnswer": {"@type": "Answer", "text": "Indicas os custos fixos do mês e quanto queres ganhar, e o FSM sugere o valor da hora com base no teu horário de trabalho. Podes ajustá-lo em cada orçamento."}}, {"@type": "Question", "name": "Serve para eletricistas, canalizadores, pintores, empreiteiros e mecânicos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. É feito para quem trabalha por conta própria ou em pequenas equipas, em obras e serviços: eletricistas, canalizadores, pintores, empreiteiros e remodelações, mecânicos, jardineiros, serralheiros e outros ofícios."}}, {"@type": "Question", "name": "Trabalho sozinho, com biscates. Serve para mim?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. É feito para quem trabalha por conta própria, com biscates ou obras pequenas. Pagas 15€/mês (+ IVA) por utilizador, por isso sozinho é só um utilizador."}}, {"@type": "Question", "name": "E se tiver um ou dois ajudantes?", "acceptedAnswer": {"@type": "Answer", "text": "Cada pessoa tem o seu acesso e só vê o calendário e as tarefas dela, não o negócio todo. Cada utilizador paga 15€/mês (+ IVA)."}}, {"@type": "Question", "name": "Funciona no telemóvel?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Funciona no telemóvel e no computador, sem instalar nada. Se o instalares no ecrã principal, como uma app, podes receber notificações no telemóvel. Ajudamos-te a fazer isso na configuração."}}, {"@type": "Question", "name": "Preciso de perceber de computadores?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Se usas o telemóvel, usas isto. É esse o ponto."}}, {"@type": "Question", "name": "A minha equipa tem de aprender a usar?", "acceptedAnswer": {"@type": "Answer", "text": "Cada pessoa só vê o que precisa para o trabalho dela. Não há formação."}}, {"@type": "Question", "name": "E a minha equipa, vai mesmo usar isto?", "acceptedAnswer": {"@type": "Answer", "text": "Cada pessoa só vê o calendário e as tarefas dela — não o negócio todo. Não é uma ferramenta de gestão que lhes é imposta, é só o trabalho do dia."}}, {"@type": "Question", "name": "Os meus dados ficam guardados?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Guardados, seguros e só teus. Podes exportar quando quiseres."}}, {"@type": "Question", "name": "Posso pôr o meu logótipo nos orçamentos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O orçamento que o cliente recebe leva o teu nome, logótipo e contactos."}}, {"@type": "Question", "name": "E se já uso Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Passamos o que já tens para a app no arranque. Não começas do zero."}}, {"@type": "Question", "name": "Já tentei uma app antes e não pegou.", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente falha porque pede uma sessão de \"organização\" à parte, e isso nunca acontece. Aqui o registo é feito no momento — antes de guardares as ferramentas, escreves o que fizeste. Sem sessão extra nenhuma."}}]}</script>
 <link rel="alternate" hreflang="pt-PT" href="https://fsmportugal.pt/">
@@ -36,6 +183,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
   :root{
     --ground:#FFFFFF; --surface:#FFFFFF; --tint:#EAFAF8; --tint-2:#F5F6FA;
@@ -604,7 +752,7 @@
       <a class="lnk" href="#preco">Preço</a>
       <a class="lnk" href="#quem-somos">Quem somos</a> <a class="lnk" href="/blog/">Blog</a>
       <a class="btn btn-ghost btn-sm btn-entrar" href="https://fsm-portugal.lovable.app/auth" style="border-color:var(--line);">Entrar</a>
-      <a class="btn btn-primary btn-sm" href="#final"><span class="t-long">Marcar demonstração</span><span class="t-short">Demonstração</span></a>
+      <a class="btn btn-primary btn-sm" href="#final"><span class="t-long">Marca 20 minutos</span><span class="t-short">20 minutos</span></a>
     </nav>
   </div>
 </header>
@@ -613,75 +761,94 @@
   <div class="wrap-wide">
     <div class="hero-inner">
       <div class="hero-text">
-        <span class="eyebrow">Para eletricistas, canalizadores, pintores, empreiteiros e outros ofícios</span>
-        <h1>Sabe se um trabalho dá <span class="hl">lucro</span> antes de o aceitares.</h1>
-        <p class="lede">O orçamento sai das tuas contas em minutos, não numa noite de caderno. Marcas 20 minutos, configuramos ao vivo e sais a ver o lucro do teu primeiro trabalho na hora.</p>
+        <h1>Sabe o que vai <span class="hl">sobrar</span>.</h1>
+        <p class="para-quem">Para quem faz obras e biscates.</p>
+        <p class="lede">Orçamentos, clientes e agenda no telemóvel. Em 20 minutos montamos o teu primeiro trabalho contigo.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#final">Ver o meu caso em 20 minutos</a>
+          <a class="btn btn-primary" href="#final">Marca 20 minutos</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="hv-photo hv-main">
-          <img src="/img/938102192c55.jpg" alt="Eletricista a trabalhar num quadro elétrico">
-          <span class="hv-tag">No terreno, todos os dias</span>
-        </div>
-        <div class="hv-photo hv-a">
-          <img src="/img/add1e886154f.jpg" alt="Canalizador a reparar uma canalização">
-        </div>
-        <div class="hv-photo hv-b">
-          <img src="/img/5c2da4d5accf.jpg" alt="Pintor a pintar a fachada de um prédio">
-        </div>
-        <div class="hv-card">
-          <div class="hv-info">
-            <span class="hv-lbl">Orçamento #142</span>
-            <span class="hv-val">380 €</span>
-          </div>
-          <span class="pill">Em curso</span>
-        </div>
+      <div class="hero-visual hx" role="img" aria-label="A aplicação FSM no telemóvel, com um lembrete e o valor que sobra de um trabalho">
+        <div class="hx-fundo"></div>
+        <div class="hx-tel"><img src="/img/app-avisos.png" alt=""></div>
+        <div class="hx-post">Ligar à<br>D. Rosa!</div>
+        <div class="hx-card"><small>Visita amanhã</small><b>9h00</b><span>D. Rosa, 3 tomadas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testemunho" id="testemunho">
+  <div class="wrap tm2">
+    <figure class="tm2-foto"><img src="/img/testemunho.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Daniel Lamas, utilizador do FSM que faz biscates">
+      <figcaption><b>Daniel Lamas</b><span>Faz biscates e usa o FSM</span></figcaption></figure>
+    <div class="tm2-texto">
+      <span class="eyebrow">Testemunho</span>
+      <h2>Só com biscates, <span class="hl">já poupa</span> isto.</h2>
+      <p>Com o calendário junta as compras de material e faz menos viagens. As contas ficam feitas na hora.</p>
+      <div class="tm2-num">
+        <div><strong>~8&nbsp;h</strong><span>por mês em contas no caderno</span></div>
+        <div><strong>~40&nbsp;€</strong><span>por mês em gasóleo e viagens</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="como">
+<section class="passos">
   <div class="wrap-wide">
     <span class="eyebrow">Como funciona</span>
-    <h2><span class="hl">Três passos</span> e o teu negócio está a andar.</h2>
+    <h2>Três passos e <span class="hl">sabes o que sobra</span>.</h2>
+    <div class="ps-fita" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
     <ol>
-      <li><div class="como-photo"><div class="como-art" role="img" aria-label="Checklist de configuração do negócio, custos e horário, com apoio por chamada">
-<svg viewBox="0 0 400 300" aria-hidden="true">
-<circle cx="350" cy="50" r="95" style="fill:var(--accent);opacity:.08"/>
-<circle cx="40" cy="285" r="115" style="fill:var(--accent);opacity:.07"/>
-<rect x="64" y="60" width="252" height="196" rx="18" style="fill:var(--surface);stroke:var(--line);stroke-width:1.5"/>
-<g style="font-family:var(--sans);font-size:17px;font-weight:600;fill:var(--ink)">
-<circle cx="102" cy="112" r="14" style="fill:var(--accent-fill)"/><path d="M95 112l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="128" y="118">Negócio</text><rect x="128" y="128" width="84" height="7" rx="3.5" style="fill:var(--line)"/>
-<circle cx="102" cy="172" r="14" style="fill:var(--accent-fill)"/><path d="M95 172l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="128" y="178">Custos</text><rect x="128" y="188" width="104" height="7" rx="3.5" style="fill:var(--line)"/>
-<circle cx="102" cy="232" r="14" style="fill:var(--accent-fill)"/><path d="M95 232l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="128" y="238">Horário</text>
-</g>
-<g transform="translate(262 30)">
-<path d="M18 62l-8 14 22-14z" style="fill:var(--accent-fill)"/>
-<rect x="0" y="0" width="124" height="62" rx="18" style="fill:var(--accent-fill)"/>
-<rect x="14" y="19" width="32" height="24" rx="6" fill="none" stroke="var(--tint)" stroke-width="3"/>
-<path d="M46 27l14-8v24l-14-8z" fill="none" stroke="var(--tint)" stroke-width="3" stroke-linejoin="round"/>
-<text x="68" y="36" style="font-family:var(--sans);font-size:14px;font-weight:700;fill:var(--tint)">20&#8239;min</text>
-</g>
-</svg></div><div class="n">1</div></div><h3>Configuramos contigo</h3><p>O teu negócio, os teus custos, o teu horário — não ficas sozinho a montar nada.</p></li>
-      <li><div class="como-photo"><div class="como-art"><div class="art-flow" role="img" aria-label="Um cliente é transformado num orçamento">
-<div class="art-card a1"><img loading="lazy" decoding="async" src="/img/6920b231e65b.jpg" alt="Cartão do cliente Carlos no pipeline"></div>
-<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
-<div class="art-card a2"><img loading="lazy" decoding="async" src="/img/bdbed4f6ca48.jpg" alt="Orçamento ORC-2026-015 na lista de orçamentos"></div>
-</div></div><div class="n">2</div></div><h3>Registas clientes e orçamentos</h3><p>Cada cliente, cada orçamento e cada trabalho fica registado, com o preço calculado por ti.</p></li>
-      <li><div class="como-photo"><div class="como-art"><div class="art-kpi">
-<span class="art-pill"><span class="dot" aria-hidden="true"></span>Em tempo real</span>
-<div class="art-card"><img loading="lazy" decoding="async" src="/img/78a68121da35.jpg" alt="Lucro estimado 4740,00 € no painel"></div>
-<svg class="bars" viewBox="0 0 200 70" aria-hidden="true">
-<g style="fill:var(--accent-fill)"><rect x="6" y="48" width="22" height="22" rx="4" opacity=".45"/><rect x="40" y="38" width="22" height="32" rx="4" opacity=".55"/><rect x="74" y="43" width="22" height="27" rx="4" opacity=".65"/><rect x="108" y="26" width="22" height="44" rx="4" opacity=".8"/><rect x="142" y="14" width="22" height="56" rx="4"/></g>
-<path d="M8 36l40-10 34 6 38-22 36-8" fill="none" style="stroke:var(--accent-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</svg></div></div><div class="n">3</div></div><h3>As contas atualizam-se sozinhas</h3><p>Faturação, custos e lucro em tempo real. Sem folhas soltas, sem adivinhar.</p></li>
+      <li>
+        <div class="ps-cena" role="img" aria-label="Chamada de 20 minutos para configurar o negócio, os custos e o horário">
+          <div class="ps-card ps-check">
+            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>O teu negócio</p><p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Os teus custos</p><p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>O teu horário</p>
+          </div>
+          <div class="ps-call"><img src="/img/7a827841fb22.jpg" alt="" loading="lazy"><div><small>Chamada comigo</small><b>20 min</b></div></div>
+          <div class="ps-tile ps-t1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3zM16 11l5-3v8l-5-3"/></svg></div>
+          <div class="ps-mao ps-m1">montamos juntos</div>
+        </div>
+        <span class="ps-num">1</span>
+        <h3>Montamos contigo</h3>
+        <p>Em 20 minutos pomos o teu negócio, os teus custos e o teu horário. Não montas nada sozinho.</p>
+      </li>
+      <li>
+        <div class="ps-cena" role="img" aria-label="Um apontamento num post-it passa a orçamento de 430 euros">
+          <div class="ps-post ps-p2">D. Rosa<br>3 tomadas<br>+ quadro</div>
+          <svg class="ps-seta" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 14C60 6 98 30 94 74M78 60l16 16 12-19" fill="none" stroke="#0C0A3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="ps-card ps-orc">
+            <div class="ps-l"><b>Orçamento</b><em>PDF</em></div>
+            <div class="ps-l"><span>Material</span><span>120,00 €</span></div>
+            <div class="ps-l"><span>Mão de obra</span><span>292,00 €</span></div>
+            <div class="ps-l"><span>Viagens</span><span>18,00 €</span></div>
+            <div class="ps-l ps-tot"><span>Total</span><span>430,00 €</span></div>
+          </div>
+          <div class="ps-tile ps-t2"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg><i>1</i></div>
+        </div>
+        <span class="ps-num">2</span>
+        <h3>Metes o trabalho</h3>
+        <p>Cliente, material e horas. O preço sai calculado e o orçamento fica pronto em PDF.</p>
+      </li>
+      <li>
+        <div class="ps-cena" role="img" aria-label="Talão de exemplo: cobrados 430 euros, menos material e viagens, sobram 292 euros">
+          <div class="ps-talao">
+            <h4>ESTE TRABALHO</h4>
+            <div class="ps-l"><span>Cobraste</span><span>430,00</span></div>
+            <div class="ps-l"><span>Material</span><span>-120,00</span></div>
+            <div class="ps-l"><span>Viagens</span><span>-18,00</span></div>
+            <div class="ps-sobra"><span>Sobra</span><b>292 €</b>
+              <svg viewBox="0 0 160 76" aria-hidden="true"><path d="M126 14C92 -1 22 8 12 36c-9 27 54 39 100 31 45-8 53-36 22-50-14-6-33-7-48-3" fill="none" stroke="#55DCD0" stroke-width="6" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <div class="ps-tile ps-t3"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h9M4 14h9"/></svg></div>
+          <div class="ps-post ps-p3">isto é teu!</div>
+        </div>
+        <span class="ps-num">3</span>
+        <h3>Sabes o que sobra</h3>
+        <p>Faturação, custos e lucro atualizados sozinhos. Sem folhas soltas e sem adivinhar.</p>
+      </li>
     </ol>
+    <p class="ps-nota">Valores de exemplo.</p>
   </div>
 </section>
 
@@ -712,53 +879,10 @@
   </div>
 </section>
 
-<section class="testemunho" id="testemunho">
-  <div class="wrap">
-    <span class="eyebrow">Testemunho</span>
-    <h2>Só com biscates, <span class="hl">já poupa</span> isto.</h2>
-    <div class="tm-who tm-who-c"><img src="/img/testemunho.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Daniel Lamas, utilizador do FSM que faz biscates"><p class="tm-by">Faz biscates e usa o FSM<span>Daniel Lamas</span><span class="tm-stars" role="img" aria-label="5 estrelas em 5">★★★★★</span></p></div>
-    <div class="tm-stats">
-      <div class="tm-stat"><strong>~40&nbsp;€</strong><span>poupados por mês em gasóleo e viagens</span></div>
-      <div class="tm-stat"><strong>~8&nbsp;h</strong><span>poupadas por mês em contas no caderno</span></div>
-    </div>
-    <p class="tm-how">Com o calendário junta as compras de material e faz menos viagens. As contas ficam feitas na hora.</p>
-  </div>
-</section>
 
-<section class="transf">
-  <div class="wrap-wide">
-    <div class="head">
-      <h2>Antes e <span class="hl">depois</span> do FSM.</h2>
-      <p class="sub">O que muda no teu dia a dia de trabalho.</p>
-    </div>
-    <div class="cols">
-      <div class="tcard before">
-        <div class="tcard-photo"><img loading="lazy" decoding="async" src="/img/867b4c9d1046.jpg" alt="Profissional com uma prancheta de papel, rodeado de calendários de parede"></div>
-        <h3>Como é hoje</h3>
-        <ul>
-          <li>Orçamentos no caderno ou no WhatsApp, feitos a olho</li>
-          <li>Não sabes se um trabalho deu lucro ou prejuízo</li>
-          <li>Clientes esquecidos, sem resposta há dias</li>
-          <li>Agenda numa folha, material anotado noutra</li>
-        </ul>
-      </div>
-      <div class="tcard after">
-        <div class="tcard-photo"><img loading="lazy" decoding="async" src="/img/9bdda0651558.jpg" alt="Profissional descontraído a usar o telemóvel na oficina"></div>
-        <h3>Com o FSM</h3>
-        <ul>
-          <li>Orçamento em PDF, com a tua marca, em minutos</li>
-          <li>O lucro de cada trabalho à vista, sempre</li>
-          <li>Aviso automático quando falta responder a alguém</li>
-          <li>Clientes, agenda e contas no telemóvel, entre obras</li>
-        </ul>
-      </div>
-    </div>
-    <div class="cta">
-      <a class="btn btn-primary" href="#final">Marcar demonstração</a>
-      <p>20 minutos, sem compromisso.</p>
-    </div>
-  </div>
-</section>
+
+
+
 
 <section class="video-sec" hidden>
   <div class="wrap-wide">
@@ -795,10 +919,10 @@
       </ul>
       <div class="lbl-u">Cada utilizador tem direito a</div>
       <ul class="per-user">
-        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> O seu próprio calendário: escolhes para quem vai cada trabalho</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> O teu próprio calendário para cada pessoa: escolhes quem faz cada trabalho</li>
         <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Tarefas diferentes atribuídas a cada pessoa</li>
         <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Clientes atribuídos a cada pessoa</li>
-        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pode criar e gerir os seus próprios clientes</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Cria e gere os próprios clientes</li>
       </ul>
       <div class="bonus">
         <div class="lbl">Incluído na configuração</div>
@@ -807,16 +931,23 @@
           <li>· Ajudamos a passar o que já tens em Excel para a app</li>
         </ul>
       </div>
-      <a class="btn btn-primary" href="#final" style="width:100%;">Marcar demonstração</a>
+      <a class="btn btn-primary" href="#final" style="width:100%;">Marca 20 minutos</a>
       <p class="iva-nota">Valores sem IVA.</p>
+      <div class="garantia"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.2 8.3-7 10-3.8-1.7-7-5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
+        <div><b>Se não vires quanto ganhas, devolvo-te os 75 €.</b><p>Faz pelo menos 5 orçamentos reais nos primeiros 30 dias. Se nenhum te mostrar quanto ganhas com o trabalho, devolvo-te a configuração.</p></div></div>
     </div>
   </div>
 </section>
 
+
 <section class="final" id="final">
-  <div class="wrap">
+  <div class="wrap fin2">
+    <div class="fin-esq">
     <h2>Deixa o <span class="hl">caderno</span> e as folhas soltas.</h2>
     <p>Marca 20 minutos. Vês o teu caso, não uma demonstração genérica.</p>
+      <div class="lf-eu"><img src="/img/7a827841fb22.jpg" alt="Gonçalo" loading="lazy"><div><b>20 minutos comigo</b><span>Sou o Gonçalo. Vemos o teu caso.</span></div></div>
+    </div>
+    <div class="fin-dir">
     <form class="lead-form" id="lead-form" novalidate>
       <div class="fld">
         <label class="l" for="lf-nome">O teu nome</label>
@@ -829,8 +960,9 @@
         <span class="err" id="lf-tel-err" role="alert"></span>
       </div>
       <div class="fld">
-        <label class="l" for="lf-oficio">O teu ofício</label>
-        <select id="lf-oficio" name="oficio">
+        <label class="l" for="lf-oficio">O que fazes?</label>
+        <div class="lf-chips"><button type="button" data-v="Eletricista" aria-pressed="false">Eletricista</button><button type="button" data-v="Canalizador" aria-pressed="false">Canalizador</button><button type="button" data-v="Construção e remodelações" aria-pressed="false">Obras</button><button type="button" data-v="Pintor" aria-pressed="false">Pintor</button><button type="button" data-v="Outro" aria-pressed="false">Outro</button></div>
+        <select id="lf-oficio" name="oficio" class="lf-escondido" tabindex="-1" aria-hidden="true">
           <option value="">Escolhe uma opção</option>
           <option>Eletricista</option>
           <option>Canalizador</option>
@@ -846,7 +978,7 @@
         <span>Aceito que usem estes dados para me contactar sobre a demonstração. Ver <a href="#privacidade">Política de Privacidade</a>.</span>
       </label>
       <span class="err" id="lf-consent-err" role="alert" style="margin:-.6rem 0 1rem;"></span>
-      <button class="btn btn-primary" type="submit">Marcar demonstração</button>
+      <button class="btn btn-primary" type="submit">Marcar pelo WhatsApp</button>
       <p class="fine">Vais para o WhatsApp com a mensagem já escrita. Só falta enviares.</p>
     </form>
     <div class="lead-ok" id="lead-ok" hidden>
@@ -854,28 +986,21 @@
       <p>Abrimos o WhatsApp com os teus dados. Carrega em enviar e respondo-te para combinarmos os 20 minutos.</p>
       <p style="margin:0;">Não abriu? <a class="inline" id="lead-ok-link" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a></p>
     </div>
+    </div>
   </div>
 </section>
 
-<section class="guar">
-  <div class="wrap">
-    <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 5-3.2 8.3-7 10-3.8-1.7-7-5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.6"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-    <span class="eyebrow">Sem risco</span>
-    <h2>Se não vires quanto ganhas, devolvo-te os 75 €.</h2>
-    <p class="desc">Faz pelo menos 5 orçamentos reais na app nos primeiros 30 dias. Se nenhum te mostrar quanto ganhas com o trabalho, devolvo-te os 75 € da configuração.</p>
-    <a class="btn btn-primary guar-cta" href="#final">Marcar 20 minutos</a>
-  </div>
-</section>
+
 
 <section class="quem" id="quem-somos">
   <div class="wrap-wide quem-grid">
     <div class="quem-text">
       <span class="pill"><span class="dot"></span>Sobre o FSM</span>
       <h2>Quem somos?</h2>
-      <p class="bio">Sou o Gonçalo. Cresci numa <strong>família de trabalho de terreno</strong>, sobretudo pedreiros.</p>
-      <p class="bio">Desde cedo vi qual era o maior problema de todos — <strong>não era o trabalho, era a desorganização</strong>. <strong>Clientes esquecidos, informação perdida, orçamentos que ninguém sabia se tinham sido enviados.</strong><span class="so-desk"> Chegavam a casa depois de quase 12 horas de trabalho, muitas vezes ainda com biscates a seguir, e <strong>nunca descansavam a sério</strong>: ficava sempre a sensação de se terem esquecido de alguma coisa, porque não a tinham registado nem enviado a ninguém.</span></p>
-      <p class="bio">Foi para <strong>acabar com essa preocupação</strong> que construí o FSM.<span class="so-desk"> Resolvi isto primeiro para eles — e depois percebi que fazia sentido <strong>trazer a mesma solução a outros negócios de trabalho de terreno</strong>, não só o da família.</span><span class="so-mob"> Primeiro para a minha família, agora para <strong>outros negócios de trabalho de terreno</strong>.</span></p>
-      <a class="btn btn-primary" href="#final">Agendar uma conversa</a>
+      <p class="bio">Sou o Gonçalo. Cresci numa família de gente das obras, sobretudo pedreiros.</p>
+      <p class="bio">Desde cedo vi qual era o maior problema de todos — <strong>não era o trabalho, era a desorganização</strong>. Clientes esquecidos, informação perdida, orçamentos que ninguém sabia se tinham sido enviados.<span class="so-desk"> Chegavam a casa depois de quase 12 horas de trabalho, muitas vezes ainda com biscates a seguir, e nunca descansavam a sério: ficava sempre a sensação de se terem esquecido de alguma coisa, porque não a tinham registado nem enviado a ninguém.</span></p>
+      <p class="bio">Foi para acabar com essa preocupação que construí o FSM.<span class="so-desk"> Resolvi isto primeiro para eles — e depois percebi que fazia sentido trazer a mesma solução a outros que fazem obras e biscates, não só o da família.</span><span class="so-mob"> Primeiro para a minha família, agora para outros que fazem obras e biscates.</span></p>
+      <a class="btn btn-primary" href="#final">Marca 20 minutos</a>
     </div>
     <div class="quem-photo">
       <img loading="lazy" decoding="async" src="/img/7a827841fb22.jpg" alt="Gonçalo Lamas">
@@ -889,19 +1014,21 @@
     <span class="eyebrow">Perguntas frequentes</span>
     <h2 style="margin-top:.6rem;">O que costumam perguntar.</h2>
     <div class="faq-list">
-      <details class="qa"><summary>Que programa posso usar para fazer orçamentos de obras?</summary><div class="ans"><p>O FSM cria o orçamento a partir dos custos reais do trabalho: materiais, horas e outras despesas. Sai em PDF com o teu logótipo e contactos, e podes enviá-lo ao cliente por link.</p></div></details>
-      <details class="qa"><summary>Como calculo o preço à hora do meu trabalho?</summary><div class="ans"><p>Indicas os custos fixos do mês e quanto queres ganhar, e o FSM sugere o valor da hora com base no teu horário de trabalho. Podes ajustá-lo em cada orçamento.</p></div></details>
-      <details class="qa"><summary>Serve para eletricistas, canalizadores, pintores, empreiteiros e mecânicos?</summary><div class="ans"><p>Sim. É feito para quem trabalha por conta própria ou em pequenas equipas, em obras e serviços: eletricistas, canalizadores, pintores, empreiteiros e remodelações, mecânicos, jardineiros, serralheiros e outros ofícios.</p></div></details>
       <details class="qa"><summary>Trabalho sozinho, com biscates. Serve para mim?</summary><div class="ans"><p>Sim. É feito para quem trabalha por conta própria, com biscates ou obras pequenas. Pagas 15€/mês (+ IVA) por utilizador, por isso sozinho é só um utilizador.</p></div></details>
+      <details class="qa"><summary>Como calculo o preço à hora do meu trabalho?</summary><div class="ans"><p>Indicas os custos fixos do mês e quanto queres ganhar, e o FSM sugere o valor da hora com base no teu horário de trabalho. Podes ajustá-lo em cada orçamento.</p></div></details>
+      <details class="qa"><summary>Preciso de perceber de computadores?</summary><div class="ans"><p>Não. Se usas o telemóvel, usas isto. É esse o ponto.</p></div></details>
+      <details class="qa"><summary>E se já uso Excel?</summary><div class="ans"><p>Passamos o que já tens para a app no arranque. Não começas do zero.</p></div></details>
+      <details class="qa"><summary>Os meus dados ficam guardados?</summary><div class="ans"><p>Sim. Guardados, seguros e só teus. Podes exportar quando quiseres.</p></div></details>
+      <details class="qa"><summary>Já tentei uma app antes e não pegou.</summary><div class="ans"><p>Normalmente falha porque pede uma sessão de "organização" à parte, e isso nunca acontece. Aqui o registo é feito no momento — antes de guardares as ferramentas, escreves o que fizeste. Sem sessão extra nenhuma.</p></div></details>
+      <details class="mais"><summary>Ver mais 7 perguntas</summary>
+      <details class="qa"><summary>Que programa posso usar para fazer orçamentos de obras?</summary><div class="ans"><p>O FSM cria o orçamento a partir dos custos reais do trabalho: materiais, horas e outras despesas. Sai em PDF com o teu logótipo e contactos, e podes enviá-lo ao cliente por link.</p></div></details>
+      <details class="qa"><summary>Serve para eletricistas, canalizadores, pintores, empreiteiros e mecânicos?</summary><div class="ans"><p>Sim. É feito para quem trabalha por conta própria ou em pequenas equipas, em obras e serviços: eletricistas, canalizadores, pintores, empreiteiros e remodelações, mecânicos, jardineiros, serralheiros e outros ofícios.</p></div></details>
       <details class="qa"><summary>E se tiver um ou dois ajudantes?</summary><div class="ans"><p>Cada pessoa tem o seu acesso e só vê o calendário e as tarefas dela, não o negócio todo. Cada utilizador paga 15€/mês (+ IVA).</p></div></details>
       <details class="qa"><summary>Funciona no telemóvel?</summary><div class="ans"><p>Sim. Funciona no telemóvel e no computador, sem instalar nada. Se o instalares no ecrã principal, como uma app, podes receber notificações no telemóvel. Ajudamos-te a fazer isso na configuração.</p></div></details>
-      <details class="qa"><summary>Preciso de perceber de computadores?</summary><div class="ans"><p>Não. Se usas o telemóvel, usas isto. É esse o ponto.</p></div></details>
       <details class="qa"><summary>A minha equipa tem de aprender a usar?</summary><div class="ans"><p>Cada pessoa só vê o que precisa para o trabalho dela. Não há formação.</p></div></details>
       <details class="qa"><summary>E a minha equipa, vai mesmo usar isto?</summary><div class="ans"><p>Cada pessoa só vê o calendário e as tarefas dela — não o negócio todo. Não é uma ferramenta de gestão que lhes é imposta, é só o trabalho do dia.</p></div></details>
-      <details class="qa"><summary>Os meus dados ficam guardados?</summary><div class="ans"><p>Sim. Guardados, seguros e só teus. Podes exportar quando quiseres.</p></div></details>
       <details class="qa"><summary>Posso pôr o meu logótipo nos orçamentos?</summary><div class="ans"><p>Sim. O orçamento que o cliente recebe leva o teu nome, logótipo e contactos.</p></div></details>
-      <details class="qa"><summary>E se já uso Excel?</summary><div class="ans"><p>Passamos o que já tens para a app no arranque. Não começas do zero.</p></div></details>
-      <details class="qa"><summary>Já tentei uma app antes e não pegou.</summary><div class="ans"><p>Normalmente falha porque pede uma sessão de "organização" à parte, e isso nunca acontece. Aqui o registo é feito no momento — antes de guardares as ferramentas, escreves o que fizeste. Sem sessão extra nenhuma.</p></div></details>
+      </details>
     </div>
   </div>
 </section>
@@ -910,7 +1037,7 @@
   <div class="wrap-wide">
     <div class="fbrand">
       <div class="brand"><svg class="logo" viewBox="6 8 208 96" role="img" aria-label="FSM"><g fill="none" stroke="currentColor" stroke-width="14"><path d="M24 100V34C24 22 32 17 45 18M9 49H45"/><path d="M97 54C90 45 62 43 62 58C62 74 96 66 96 82C96 98 66 99 57 87"/><path d="M118 100V42M118 64C118 54 124 49 132 49C141 49 146 54 146 64V100M146 64C146 54 152 49 161 49C171 49 176 55 176 65V100"/></g><rect x="191" y="80" width="20" height="20" fill="#55DCD0"/></svg></div>
-      <p>Gestão de clientes, obra e contas para quem faz trabalho de terreno em Portugal.</p>
+      <p>Gestão de clientes, obra e contas para quem faz obras e biscates em Portugal.</p>
     </div>
     <div>
       <h4>Produto</h4>
@@ -924,7 +1051,7 @@
       <h4>Contacto</h4>
       <ul>
         <li><a href="#quem-somos">Quem somos</a></li>
-        <li><a href="#final">Marcar demonstração</a></li>
+        <li><a href="#final">Marca 20 minutos</a></li>
       </ul>
     </div>
     <div class="fbottom" style="grid-column:1/-1;">
@@ -1491,7 +1618,7 @@
       marca(f.nome, "lf-nome-err", nome.length < 2 ? "Escreve o teu nome." : "");
       var digitos = f.tel.value.replace(/[\s().-]/g, "").replace(/^(\+|00)351/, "");
       marca(f.tel, "lf-tel-err", /^[29]\d{8}$/.test(digitos) ? "" : "Indica um número português com 9 dígitos.");
-      marca(f.oficio, "lf-oficio-err", f.oficio.value ? "" : "Escolhe o teu ofício.");
+      marca(f.oficio, "lf-oficio-err", f.oficio.value ? "" : "Escolhe o que fazes.");
       marca(f.consent, "lf-consent-err", f.consent.checked ? "" : "Precisamos do teu consentimento para te contactar.");
       if (primeiro) primeiro.focus();
       return ok ? { nome: nome, tel: digitos, oficio: f.oficio.value } : null;
@@ -1565,4 +1692,15 @@
 })();
 </script>
 
+<a class="btn btn-primary fixo" href="#final">Marca 20 minutos</a>
+<script>
+(function(){
+  var sel=document.getElementById("lf-oficio"), ch=[].slice.call(document.querySelectorAll(".lf-chips button"));
+  ch.forEach(function(b){b.addEventListener("click",function(){sel.value=b.dataset.v;ch.forEach(function(x){x.setAttribute("aria-pressed",x===b)});sel.dispatchEvent(new Event("change",{bubbles:true}))})});
+  var fx=document.querySelector(".fixo"), fim=document.getElementById("final"), topo=document.querySelector(".hero");
+  function ver(){var f=fim.getBoundingClientRect(), t=topo.getBoundingClientRect();fx.classList.toggle("on", topo.offsetHeight>0 && t.bottom<80 && !(f.top<innerHeight && f.bottom>0))}
+  addEventListener("hashchange",function(){setTimeout(ver,60)});
+  addEventListener("scroll",ver,{passive:true});ver();
+})();
+</script>
 </body></html>

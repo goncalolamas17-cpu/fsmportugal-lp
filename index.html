@@ -248,6 +248,63 @@
     .zzsec .zz-c1, .zzsec .zz-c2{width:50% !important;}
   }
 </style>
+<style>
+.opc-trial{background:#55DCD0;color:#0C0A3E;border-radius:16px;padding:1.5rem;max-width:440px;margin:0 0 1rem;text-align:left;box-shadow:0 24px 50px -24px rgba(0,0,0,.55);}
+.opc-trial h3{margin:0 0 .35rem;font-size:1.25rem;font-weight:800;color:#0C0A3E;text-align:left;}
+.final .opc-trial p{margin:0 0 1rem;color:#0C0A3E;font-size:.98rem;line-height:1.45;text-align:left;}
+.opc-trial .btn{width:100%;background:#0C0A3E;border-color:#0C0A3E;color:#fff;min-height:48px;font-size:1rem;}
+.lead-form .opc-t{margin:0 0 .35rem;font-size:1.15rem;font-weight:800;color:#0C0A3E;}
+.lead-form .opc-sub{margin:0 0 1.1rem;font-size:.92rem;line-height:1.45;color:#4A4D6B;}
+.lead-form #agenda-link{width:100%;margin-bottom:.8rem;}
+.lead-form .opc-ou{margin:0 0 1rem;text-align:center;font-size:.85rem;color:#4A4D6B;}
+.opc-call{background:#fff;color:#0C0A3E;border-radius:16px;padding:1.5rem;max-width:440px;text-align:left;box-shadow:0 24px 50px -24px rgba(0,0,0,.55);}
+.opc-call h3{margin:0 0 .35rem;font-size:1.25rem;font-weight:800;color:#0C0A3E;text-align:left;}
+.final .opc-call p{margin:0 0 1rem;font-size:.98rem;line-height:1.45;color:#4A4D6B;text-align:left;}
+.opc-call .btn{width:100%;min-height:48px;font-size:1rem;background:#0C0A3E;border-color:#0C0A3E;color:#fff;}
+.agenda-modal{position:fixed;inset:0;z-index:300;background:rgba(12,10,62,.72);display:flex;align-items:center;justify-content:center;padding:1rem;overflow-y:auto;}
+.agenda-modal[hidden]{display:none;}
+.agenda-caixa{position:relative;background:#fff;color:#0C0A3E;border-radius:18px;width:100%;max-width:460px;padding:1.6rem 1.5rem 1.4rem;max-height:calc(100dvh - 2rem);overflow-y:auto;box-shadow:0 30px 70px -20px rgba(0,0,0,.6);text-align:left;}
+.agenda-caixa .lead-form,.agenda-caixa .lead-ok{background:transparent;box-shadow:none;padding:0;max-width:none;margin:0;}
+.agenda-x{all:unset;box-sizing:border-box;cursor:pointer;position:absolute;top:.7rem;right:.7rem;width:36px;height:36px;border-radius:50%;background:#ECEEF4;color:#0C0A3E;display:grid;place-items:center;font-size:1.4rem;line-height:1;}
+.agenda-x:focus-visible{outline:2px solid #0C0A3E;outline-offset:2px;}
+.agenda-caixa .opc-t{padding-right:2.4rem;}
+html.agenda-aberta,html.agenda-aberta body{overflow:hidden;}
+@media (max-width:899px){.opc-trial,.opc-call{max-width:none;}}
+.hx-glow{left:50%;top:70px;width:360px;height:360px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,rgba(85,220,208,.38),rgba(85,220,208,0) 66%);filter:blur(8px);z-index:0;animation:hx-brilho 4.5s ease-in-out infinite;pointer-events:none;}
+.hx-tel{z-index:1;animation:hx-flota 7s ease-in-out infinite;}
+.hx-ecra{position:relative;border-radius:34px;overflow:hidden;container-type:inline-size;}
+.hx-ring{position:absolute;left:3.4%;right:3.4%;top:16.1%;height:13.3%;border-radius:5.5cqw;border:2px solid #55DCD0;opacity:0;pointer-events:none;}
+.hx-num{position:absolute;left:5.6%;top:20.1%;width:46%;height:5.7%;background:#0C0A3E;color:#fff;font-weight:800;font-size:8.7cqw;line-height:1;display:none;align-items:center;font-variant-numeric:tabular-nums;letter-spacing:-.01em;}
+.hx.hx-vivo .hx-num{display:flex;}
+.hx-chips{left:calc(50% - 246px);top:128px;display:flex;flex-direction:column;gap:10px;z-index:3;}
+.hx-chips span{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:#fff;color:#0C0A3E;font-weight:700;font-size:.86rem;line-height:1;padding:10px 14px 10px 10px;border-radius:999px;box-shadow:0 14px 28px rgba(12,10,62,.28);opacity:0;transform:translateX(-18px) scale(.94);animation:hx-entra .55s cubic-bezier(.2,.9,.3,1.2) forwards;}
+.hx-chips span::before{content:"";width:18px;height:18px;border-radius:50%;background:#55DCD0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 8.5l2.7 2.5L12 5.5' stroke='%230C0A3E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;flex:none;}
+.hx-chips span:nth-child(1){animation-delay:.5s;}
+.hx-chips span:nth-child(2){animation-delay:.95s;margin-left:18px;}
+.hx-chips span:nth-child(3){animation-delay:1.4s;margin-left:4px;}
+.hx-post{z-index:3;}.hx-card{z-index:3;}
+@keyframes hx-entra{to{opacity:1;transform:none;}}
+@keyframes hx-flota{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
+@keyframes hx-brilho{0%,100%{opacity:.55;scale:1;}50%{opacity:1;scale:1.07;}}
+@keyframes hx-anel{0%{opacity:0;transform:scale(1);}25%{opacity:1;}100%{opacity:0;transform:scale(1.045);}}
+.hx.hx-vivo .hx-ring{animation:hx-anel 2.2s ease-out 2.9s 2;}
+@media (max-width:899px){.hero-visual.hx{height:620px;}.hx-tel{top:64px;}.hx-glow{top:120px;width:300px;height:300px;}.hx-chips{flex-direction:row;left:50%;translate:-50% 0;top:2px;gap:7px;}.hx-chips span,.hx-chips span:nth-child(2),.hx-chips span:nth-child(3){margin-left:0;font-size:.8rem;padding:9px 12px 9px 9px;}.hx-chips span::before{width:16px;height:16px;background-size:11px;}.hero-visual.hx .hx-post{top:489px;}.hero-visual.hx .hx-card{top:444px;}}
+
+body .hero .hero-et{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.2rem;font-weight:700;font-size:.8rem;line-height:1;letter-spacing:.15em;text-transform:uppercase;color:#55DCD0;}
+body .hero .hero-et::before{content:"";width:30px;height:9px;background:linear-gradient(#55DCD0,#55DCD0) 0 100%/100% 2px no-repeat,repeating-linear-gradient(90deg,#55DCD0 0 2px,transparent 2px 7px) 0 0/100% 7px no-repeat;flex:none;}
+body .hero h1{font-size:clamp(2.7rem,5.6vw,4.3rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 1.3rem;max-width:none;text-wrap:balance;}
+body .hero h1 .hl{display:block;width:max-content;max-width:100%;padding:0;}
+body .hero h1 .hl::after{content:"";display:block;width:100%;height:12px;margin-top:.16em;background:linear-gradient(#55DCD0,#55DCD0) 0 100%/100% 3px no-repeat,repeating-linear-gradient(90deg,#55DCD0 0 2px,transparent 2px 13px) 0 0/100% 9px no-repeat;}
+.hero-sq{display:inline-block;width:.15em;height:.15em;margin-left:.07em;background:#55DCD0;font-style:normal;}
+body .hero p.lede{font-size:clamp(1.08rem,1.9vw,1.28rem);line-height:1.5;max-width:30em;margin:0 0 1.9rem;}
+body .hero .actions{gap:.8rem;margin-top:0;}
+body .hero .actions .btn{padding:1rem 1.6rem;font-size:1rem;}
+@media (max-width:899px){body .hero .hero-et{font-size:.74rem;}body .hero h1{font-size:clamp(2.4rem,10.5vw,3.3rem);}body .hero .actions{display:grid;grid-template-columns:1fr;}}
+.tm2-texto p.tm2-ano{margin:1.5rem 0 0;font-size:1.2rem;font-weight:700;line-height:1.6;color:#0C0A3E;max-width:none;}
+.tm2-ano .hl{background:linear-gradient(transparent 60%,rgba(85,220,208,.75) 60% 92%,transparent 92%);padding:0 .1em;white-space:nowrap;}
+@media (prefers-reduced-motion:reduce){.hx-tel,.hx-glow,.hx-card{animation:none !important;}.hx-chips span{animation:none;opacity:1;transform:none;}.hx-num,.hx-ring{display:none !important;}}
+
+</style>
 </head>
 <body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -822,7 +879,7 @@
       <a class="lnk" href="#preco">Preço</a>
       <a class="lnk" href="#quem-somos">Quem somos</a> <a class="lnk" href="/blog/">Blog</a>
       <a class="btn btn-ghost btn-sm btn-entrar" href="https://fsm-portugal.lovable.app/auth" style="border-color:var(--line);">Entrar</a>
-      <a class="btn btn-primary btn-sm" href="#final"><span class="t-long">Marca 20 minutos</span><span class="t-short">20 minutos</span></a>
+      <a class="btn btn-primary btn-sm" href="#final"><span class="t-long">Experimenta 30 dias grátis</span><span class="t-short">30 dias grátis</span></a>
     </nav>
   </div>
 </header>
@@ -831,17 +888,20 @@
   <div class="wrap-wide">
     <div class="hero-inner">
       <div class="hero-text">
-        <h1>Sabe o que vai <span class="hl">sobrar</span>.</h1>
-        <p class="para-quem">Para quem faz obras e biscates.</p>
-        <p class="lede">Orçamentos, clientes e agenda no telemóvel. Em 20 minutos montamos o teu primeiro trabalho contigo.</p>
+        <p class="hero-et">Para quem faz obras e biscates</p>
+        <h1>Sabe o que vai <span class="hl">sobrar<i class="hero-sq" aria-hidden="true"></i></span></h1>
+        <p class="lede">Orçamentos, clientes e agenda no telemóvel. Pões o material e as horas e vês a conta antes de combinares o preço.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#final">Marca 20 minutos</a>
+          <a class="btn btn-primary" href="https://fsm-portugal.lovable.app/auth?modo=registar" rel="noopener">Experimenta 30 dias grátis</a>
+          <a class="btn btn-ghost" href="#final" data-abrir-agenda>Marca 20 minutos comigo</a>
         </div>
       </div>
-      <div class="hero-visual hx" role="img" aria-label="A aplicação FSM no telemóvel, com um lembrete e o valor que sobra de um trabalho">
-        <div class="hx-fundo"></div>
-        <div class="hx-tel"><img src="/img/app-avisos.png" alt=""></div>
-        <div class="hx-post">Ligar à<br>D. Rosa!</div>
+      <div class="hero-visual hx" role="img" aria-label="A aplicação FSM no telemóvel, com o painel que mostra o lucro estimado dos trabalhos">
+      <div class="hx-fundo"></div>
+      <div class="hx-glow"></div>
+      <div class="hx-tel"><div class="hx-ecra"><img src="/img/app-painel.png" alt=""><span class="hx-ring"></span><span class="hx-num" aria-hidden="true">3814,48 €</span></div></div>
+      <div class="hx-chips" aria-hidden="true"><span>Material</span><span>Horas</span><span>Deslocação</span></div>
+      <div class="hx-post">Faz a conta<br>antes!</div>
         <div class="hx-card"><small>Visita amanhã</small><b>9h00</b><span>D. Rosa, 3 tomadas</span></div>
       </div>
     </div>
@@ -859,6 +919,7 @@
         <div><strong>~8&nbsp;h</strong><span>por mês em contas no caderno</span></div>
         <div><strong>~40&nbsp;€</strong><span>por mês em gasóleo e viagens</span></div>
       </div>
+      <p class="tm2-ano">Ao fim de um ano, são <span class="hl">~12 dias de trabalho</span> e <span class="hl">~480&nbsp;€</span> poupados.</p>
     </div>
   </div>
 </section>
@@ -1107,7 +1168,7 @@
           <li>· Ajudamos a passar o que já tens em Excel para a app</li>
         </ul>
       </div>
-      <a class="btn btn-primary" href="#final" style="width:100%;">Marca 20 minutos</a>
+      <a class="btn btn-primary" href="https://fsm-portugal.lovable.app/auth?modo=registar" rel="noopener" style="width:100%;">Experimenta 30 dias grátis</a>
       <p class="iva-nota">Valores sem IVA.</p>
       <div class="garantia"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.2 8.3-7 10-3.8-1.7-7-5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
         <div><b>Se não vires quanto ganhas, devolvo-te os 75 €.</b><p>Faz pelo menos 5 orçamentos reais nos primeiros 30 dias. Se nenhum te mostrar quanto ganhas com o trabalho, devolvo-te a configuração.</p></div></div>
@@ -1120,12 +1181,29 @@
   <div class="wrap fin2">
     <div class="fin-esq">
     <h2>Deixa o <span class="hl">caderno</span> e as folhas soltas.</h2>
-    <p>Marca 20 minutos. Vês o teu caso, não uma demonstração genérica.</p>
+    <p>Experimenta 30 dias grátis, sem cartão. Ou marca 20 minutos comigo: percebo o teu caso e explico-te como o FSM te pode ajudar.</p>
       <div class="lf-eu"><img src="/img/7a827841fb22.jpg" alt="Gonçalo" loading="lazy"><div><b>20 minutos comigo</b><span>Sou o Gonçalo. Vemos o teu caso.</span></div></div>
     </div>
     <div class="fin-dir">
-    <form class="lead-form" id="lead-form" novalidate>
-      <div class="fld">
+    <div class="opc-trial">
+      <h3>Começa já</h3>
+      <p>Cria a tua conta e experimenta com os teus trabalhos. 30 dias grátis, sem cartão.</p>
+      <a class="btn btn-primary" href="https://fsm-portugal.lovable.app/auth?modo=registar" rel="noopener">Experimenta 30 dias grátis</a>
+    </div>
+    <div class="opc-call">
+      <h3>Prefiro que me expliques</h3>
+      <p>20 minutos comigo. Percebo o teu caso e explico-te como o FSM funciona e se aplica ao teu trabalho.</p>
+      <button type="button" class="btn btn-primary" data-abrir-agenda>Marca 20 minutos comigo</button>
+    </div>
+    <div class="agenda-modal" id="agenda-modal" hidden role="dialog" aria-modal="true" aria-labelledby="agenda-titulo">
+      <div class="agenda-caixa">
+        <button type="button" class="agenda-x" aria-label="Fechar" data-fechar-agenda>&times;</button>
+        <form class="lead-form" id="lead-form" novalidate>
+      <h3 class="opc-t" id="agenda-titulo">Marca 20 minutos comigo</h3>
+      <p class="opc-sub">Deixa o teu contacto. Percebo o teu caso e explico-te como o FSM funciona e se aplica ao teu trabalho.</p>
+      <a class="btn btn-primary" id="agenda-link" href="#" target="_blank" rel="noopener" hidden>Escolher dia e hora</a>
+      <p class="opc-ou" id="agenda-ou" hidden>ou deixa o teu contacto</p>
+<div class="fld">
         <label class="l" for="lf-nome">O teu nome</label>
         <input type="text" id="lf-nome" name="nome" autocomplete="name" maxlength="80">
         <span class="err" id="lf-nome-err" role="alert"></span>
@@ -1151,16 +1229,18 @@
       <input type="text" name="website" id="lf-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0;">
       <label class="consent" for="lf-consent">
         <input type="checkbox" id="lf-consent" name="consent">
-        <span>Aceito que usem estes dados para me contactar sobre a demonstração. Ver <a href="#privacidade">Política de Privacidade</a>.</span>
+        <span>Aceito que usem estes dados para me contactar para marcar os 20 minutos. Ver <a href="#privacidade">Política de Privacidade</a>.</span>
       </label>
       <span class="err" id="lf-consent-err" role="alert" style="margin:-.6rem 0 1rem;"></span>
       <button class="btn btn-primary" type="submit">Marcar pelo WhatsApp</button>
       <p class="fine">Vais para o WhatsApp com a mensagem já escrita. Só falta enviares.</p>
     </form>
-    <div class="lead-ok" id="lead-ok" hidden>
+        <div class="lead-ok" id="lead-ok" hidden>
       <h3>Falta só enviar a mensagem.</h3>
       <p>Abrimos o WhatsApp com os teus dados. Carrega em enviar e respondo-te para combinarmos os 20 minutos.</p>
       <p style="margin:0;">Não abriu? <a class="inline" id="lead-ok-link" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a></p>
+    </div>
+      </div>
     </div>
     </div>
   </div>
@@ -1176,7 +1256,7 @@
       <p class="bio">Sou o Gonçalo. Cresci numa família de gente das obras, sobretudo pedreiros.</p>
       <p class="bio">Desde cedo vi qual era o maior problema de todos — <strong>não era o trabalho, era a desorganização</strong>. Clientes esquecidos, informação perdida, orçamentos que ninguém sabia se tinham sido enviados.<span class="so-desk"> Chegavam a casa depois de quase 12 horas de trabalho, muitas vezes ainda com biscates a seguir, e nunca descansavam a sério: ficava sempre a sensação de se terem esquecido de alguma coisa, porque não a tinham registado nem enviado a ninguém.</span></p>
       <p class="bio">Foi para acabar com essa preocupação que construí o FSM.<span class="so-desk"> Resolvi isto primeiro para eles — e depois percebi que fazia sentido trazer a mesma solução a outros que fazem obras e biscates, não só o da família.</span><span class="so-mob"> Primeiro para a minha família, agora para outros que fazem obras e biscates.</span></p>
-      <a class="btn btn-primary" href="#final">Marca 20 minutos</a>
+      <a class="btn btn-primary" href="#final">Experimenta 30 dias grátis</a>
     </div>
     <div class="quem-photo">
       <img loading="lazy" decoding="async" src="/img/7a827841fb22.jpg" alt="Gonçalo Lamas">
@@ -1227,7 +1307,7 @@
       <h4>Contacto</h4>
       <ul>
         <li><a href="#quem-somos">Quem somos</a></li>
-        <li><a href="#final">Marca 20 minutos</a></li>
+        <li><a href="#final">Experimenta 30 dias grátis</a></li>
       </ul>
     </div>
     <div class="fbottom" style="grid-column:1/-1;">
@@ -1807,7 +1887,7 @@
       e.preventDefault();
       var d = validar();
       if (!d) return;
-      var msg = "Olá! Quero marcar uma demonstração de 20 minutos do FSM.\n\nNome: " + d.nome + "\nTelemóvel: " + d.tel + "\nOfício: " + d.oficio;
+      var msg = "Olá! Quero marcar 20 minutos para perceber como o FSM me pode ajudar.\n\nNome: " + d.nome + "\nTelemóvel: " + d.tel + "\nOfício: " + d.oficio;
       var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
       document.getElementById("lead-ok-link").href = url;
       form.hidden = true;
@@ -1868,7 +1948,49 @@
 })();
 </script>
 
-<a class="btn btn-primary fixo" href="#final">Marca 20 minutos</a>
+<a class="btn btn-primary fixo" href="#final">Experimenta 30 dias grátis</a>
+<script>
+(function(){
+  var AGENDA_URL = "";
+  var a=document.getElementById("agenda-link"), ou=document.getElementById("agenda-ou");
+  if(a && AGENDA_URL){ a.href=AGENDA_URL; a.hidden=false; if(ou) ou.hidden=false; }
+  var hx=document.querySelector(".hx"), num=document.querySelector(".hx-num");
+  if(hx && num && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)){
+    var ALVO=3814.48;
+    function fmt(v){ return v.toFixed(2).replace(".",",")+" \u20AC"; }
+    num.textContent=fmt(0); hx.classList.add("hx-vivo");
+    var t0=null, atraso=1700, dur=1700;
+    function passo(t){
+      if(t0===null) t0=t;
+      var k=Math.min(Math.max((t-t0-atraso)/dur,0),1), e=1-Math.pow(1-k,3);
+      num.textContent=fmt(ALVO*e);
+      if(k<1) requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  }
+  var modal=document.getElementById("agenda-modal"), ultimo=null;
+  if(!modal) return;
+  function abrir(ev){
+    if(ev) ev.preventDefault();
+    ultimo=document.activeElement;
+    modal.hidden=false;
+    document.documentElement.classList.add("agenda-aberta");
+    var campo=document.getElementById("lf-nome");
+    if(campo && !document.getElementById("lead-form").hidden) setTimeout(function(){campo.focus();},30);
+  }
+  function fechar(){
+    if(modal.hidden) return;
+    modal.hidden=true;
+    document.documentElement.classList.remove("agenda-aberta");
+    if(ultimo && ultimo.focus) ultimo.focus();
+  }
+  [].slice.call(document.querySelectorAll("[data-abrir-agenda]")).forEach(function(b){ b.addEventListener("click",abrir); });
+  [].slice.call(document.querySelectorAll("[data-fechar-agenda]")).forEach(function(b){ b.addEventListener("click",fechar); });
+  modal.addEventListener("mousedown",function(ev){ if(ev.target===modal) fechar(); });
+  document.addEventListener("keydown",function(ev){ if(ev.key==="Escape") fechar(); });
+})();
+</script>
+
 <script>
 (function(){
   var sel=document.getElementById("lf-oficio"), ch=[].slice.call(document.querySelectorAll(".lf-chips button"));
